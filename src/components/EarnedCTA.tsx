@@ -2,7 +2,7 @@ import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 
 const APK_DOWNLOAD_URL =
-  'https://github.com/anveshr312-bit/moodmirror-web/releases/download/v1.0.0/MoodMirror.apk';
+  'https://github.com/ishika2308-bit/Moodmirror/releases/download/moodmirror-v1-gift/MoodMirror-v1.0-release.apk';
 
 const apkMeta = [
   { label: 'Version', value: 'v1.0 Gift Edition' },
